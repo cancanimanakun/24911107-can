@@ -1,0 +1,15 @@
+.proje-karti {
+  padding: 20px;
+  border: 2px solid var(--kenarlik);
+  border-radius: 14px;
+  background-color: var(--kart);
+}
+
+.proje-karti h3 {
+  margin-top: 0;
+}
+
+.proje-karti a {
+  color: var(--vurgu);
+  font-weight: 600;
+}

@@ -1,0 +1,31 @@
+.rozet {
+  padding: 14px;
+  border: 2px solid var(--kenarlik);
+  border-radius: 12px;
+  background-color: var(--kart);
+}
+
+.rozet p {
+  margin: 0;
+}
+
+.rozet-ad {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.rozet-hedef {
+  font-size: 0.85rem;
+  color: var(--soluk);
+}
+
+/* seviye 4 ve üstü */
+.rozet-ileri {
+  border-color: var(--ikincil);
+}
+
+.rozet-ileri .rozet-hedef {
+  color: var(--ikincil);
+}

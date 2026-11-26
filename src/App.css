@@ -1,0 +1,119 @@
+.sayfa {
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 6%;
+  border-bottom: 1px solid var(--kenarlik);
+}
+
+.logo {
+  margin: 0;
+  color: var(--vurgu);
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.menu a {
+  color: var(--yazi);
+  text-decoration: none;
+}
+
+.tema-buton {
+  padding: 8px 10px;
+  border: 2px solid var(--kenarlik);
+  border-radius: 50%;
+  background-color: var(--kart);
+  cursor: pointer;
+}
+
+/* Bölümler */
+.bolum {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 6%;
+}
+
+.bolum h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--vurgu);
+}
+
+/* Hakkımda */
+.hakkimda {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+
+.avatar {
+  width: 180px;
+  border: 4px solid var(--vurgu);
+  border-radius: 50%;
+}
+
+.hakkimda-metin {
+  flex: 1;
+  min-width: 260px;
+}
+
+.okul {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.populer {
+  margin-left: 10px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background-color: var(--ikincil);
+  color: #ffffff;
+}
+
+/* Kartlar yan yana (grid) */
+.kartlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* İletişim */
+.iletisim {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.iletisim a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border: 2px solid var(--kenarlik);
+  border-radius: 12px;
+  background-color: var(--kart);
+  color: var(--yazi);
+  text-decoration: none;
+}
+
+/* Footer */
+.footer {
+  padding: 16px;
+  border-top: 1px solid var(--kenarlik);
+  text-align: center;
+}
